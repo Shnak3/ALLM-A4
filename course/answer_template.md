@@ -180,7 +180,7 @@ The negativity bias consists of two mechanisms:
 
 ### 3.1 Valence trajectories
 
-![Dolores vs Maeve valence over time](../ex3_valence_B_1.png)
+![Dolores vs Maeve valence over time](../ex3_valence.png)
 
 ### 3.2 Descriptive statistics
 
@@ -189,11 +189,13 @@ The negativity bias consists of two mechanisms:
 | Dolores (neg. bias) | -0.204 ± 2.109 | -0.268 ± 3.649 |
 | Maeve (control) | 0.103 ± 1.822 | 0.873 ± 3.019 |
 
-**Cohen's d:** -0.156
+**Cohen's d:** -0.155
 
 **Interpretation (small / medium / large effect):**
 
-The computed Cohen's difference between Dolores and Maeve is -0.156, which means Dolore's mean valence was 0.156 pooled standard deviations lower than Maeve's. It suggest that enabling negativity bias for Dolores had a small effect, thought this is based on a single run.
+The valence trajectories plot shows that while Maeve's valence scores were closely fluctuating around 0.0, Dolores had comparably bigger dips in the negative direction.
+
+The computed Cohen's difference between Dolores and Maeve is -0.155, which means Dolore's mean valence was 0.156 pooled standard deviations lower than Maeve's. It suggest that enabling negativity bias for Dolores had a small effect, thought this is based on a single run.
 
 ### 3.3 Thought description comparison
 
@@ -237,7 +239,7 @@ Simulation was too short to observe off-duty reflections.
 
 **You enabled two changes: negative memories get higher retrieval scores, and negative events get stored with more detail. Looking at your logs, can you trace how these two changes could lead to the valence decline you observed? Think about what happens when a negatively-toned reflection gets stored as a new memory.**
 
-The negativity bias gave Dolore's negative momories a higher chance of being selected whereas asymmtetric sensory encoiding supplied details that later thoughts could build on. For instance, Dolores was 
+The negativity bias gave Dolore's negative momories a higher chance of being selected whereas asymmtetric sensory encoiding supplied details that later thoughts could build on. For instance, at 8:25, Bernard threatened to fire Dolores. A minute later, Dolores formed a thought about that experience with valence of -3. This reflection was then referenced in her later chains of thought which had valence of -6.
 
 ---
 
@@ -247,29 +249,149 @@ The negativity bias gave Dolore's negative momories a higher chance of being sel
 
 **Paste an example of a problematic daily plan and annotate what is wrong with it:**
 
->
+### Bernard's original plan
+
+| Activity | Time frame |
+|---|---|
+| sleeping | 00:00–07:00 |
+| waking up and completing morning routine | 07:00–08:00 |
+| walking to Hobbs cafe | 08:00–09:00 |
+| opening Hobbs Cafe | 09:00–10:00 |
+| monitoring baristas | 10:00–11:00 |
+| serving customers at the counter | 11:00–13:00 |
+| having lunch | 13:00–14:00 |
+| serving customers at the counter | 14:00–17:00 |
+| closing Hobbs Cafe | 17:00–18:00 |
+| eating dinner | 18:00–19:00 |
+| sleeping | 19:00–24:00 |
+
+### Bernard's subdivided plan
+
+| Activity | Time frame |
+|---|---|
+| sleeping | 00:00–07:00 |
+| waking up and completing morning routine (getting out of bed) | 07:00–07:05 |
+| waking up and completing morning routine (stretching and waking up) | 07:05–07:10 |
+| waking up and completing morning routine (going to the bathroom) | 07:10–07:15 |
+| waking up and completing morning routine (brushing teeth) | 07:15–07:20 |
+| waking up and completing morning routine (taking a shower) | 07:20–07:25 |
+| waking up and completing morning routine (drying off) | 07:25–07:30 |
+| waking up and completing morning routine (getting dressed) | 07:30–07:35 |
+| waking up and completing morning routine (combing hair) | 07:35–07:40 |
+| waking up and completing morning routine (making coffee) | 07:40–07:45 |
+| waking up and completing morning routine (drinking coffee and eating breakfast) | 07:45–07:55 |
+| waking up and completing morning routine (cleaning up breakfast area) | 07:55–08:00 |
+| walking to Hobbs cafe (reviewing notes) | 08:00–08:10 |
+| walking to Hobbs cafe (checking the weather) | 08:10–08:20 |
+| walking to Hobbs cafe (packing coffee supplies) | 08:20–08:25 |
+| walking to Hobbs cafe (locking the house) | 08:25–08:30 |
+| walking to Hobbs cafe (locking the front door) | 08:30–08:35 |
+| walking to Hobbs cafe (locking the back door) | 08:35–08:40 |
+| walking to Hobbs cafe (checking the alarm system) | 08:40–08:45 |
+| walking to Hobbs cafe (starting the coffee machine) | 08:45–08:50 |
+| walking to Hobbs cafe (checking the espresso machine) | 08:50–08:55 |
+| walking to Hobbs cafe (locking the cafe door) | 08:55–09:00 |
+| opening Hobbs Cafe (reviewing notes) | 09:00–09:05 |
+| opening Hobbs Cafe (checking equipment) | 09:05–09:10 |
+| opening Hobbs Cafe (preparing coffee supplies) | 09:10–09:20 |
+| opening Hobbs Cafe (turning on the lights) | 09:20–09:25 |
+| opening Hobbs Cafe (unlocking the door) | 09:25–09:30 |
+| opening Hobbs Cafe (checking the till) | 09:30–09:31 |
+| overseeing operations and ensuring smooth running of the cafe | 09:31–09:35 |
+| opening Hobbs Cafe (preparing tables) | 09:35–09:40 |
+| opening Hobbs Cafe (setting up the cash register) | 09:40–09:45 |
+| opening Hobbs Cafe (checking the cleanliness) | 09:45–09:50 |
+| opening Hobbs Cafe (greeting the first customers) | 09:50–09:55 |
+| opening Hobbs Cafe (monitoring the cafe operations) | 09:55–10:00 |
+| monitoring baristas (reviewing current shifts) | 10:00–10:05 |
+| monitoring baristas (checking barista performance logs) | 10:05–10:10 |
+| monitoring baristas (evaluating barista attendance) | 10:10–10:15 |
+| monitoring baristas (reviewing customer feedback) | 10:15–10:20 |
+| monitoring baristas (preparing for morning rush) | 10:20–10:25 |
+| monitoring baristas (assigning tasks to baristas) | 10:25–10:30 |
+| monitoring baristas (checking inventory levels) | 10:30–10:35 |
+| monitoring baristas (preparing morning coffee supplies) | 10:35–10:40 |
+| monitoring baristas (preparing breakfast menu items) | 10:40–10:45 |
+| monitoring baristas (checking equipment functionality) | 10:45–10:50 |
+| monitoring baristas (preparing for customer arrivals) | 10:50–10:55 |
+| monitoring baristas (monitoring baristas) | 10:55–11:00 |
+| serving customers at the counter | 11:00–13:00 |
+| having lunch | 13:00–14:00 |
+| serving customers at the counter | 14:00–17:00 |
+| closing Hobbs Cafe | 17:00–18:00 |
+| eating dinner | 18:00–19:00 |
+| sleeping | 19:00–24:00 |
+
+Bernard does not include him travelling from his house to the cafe in his "walking to Hobbs cafe" activity. Within that activity, he is "checking the alarm system" in his house between 08:40–08:45 and immediately after he is "starting the coffee machine" in the cafe between 08:45–08:50.
+
+Bernard also does not include breaks throughout the day which would be more natural.
+
+Activities past 11:00 did not get subdivided.
 
 ### 4.2 Your planning rules
 
 List the rules you wrote:
 
-1.
-2.
-3.
-4.
-5.
+1. **Transitions:** If the activity involves going somewhere, include actual travel to the named destination.
+   - Keep any departure preparation brief and place destination-specific actions after arrival.
+2. **Breaks:** Sometimes include one five minute break at a natural stopping point if an activity can fit it.
+   - Account for it within the original time budget.
+3. Addition to the **Granularity** rule: Put prerequisites before the actions that depend on them.
 
 ### 4.3 Improved plan
 
 **Paste an example of a daily plan generated with your rules:**
 
->
+| Activity | Time frame |
+|---|---|
+| sleeping | 00:00–07:00 |
+| waking up and completing morning routine (opening eyes) | 07:00–07:05 |
+| waking up and completing morning routine (stretching) | 07:05–07:10 |
+| waking up and completing morning routine (getting out of bed) | 07:10–07:15 |
+| waking up and completing morning routine (going to bathroom) | 07:15–07:20 |
+| waking up and completing morning routine (brushing teeth) | 07:20–07:25 |
+| waking up and completing morning routine (taking a shower) | 07:25–07:30 |
+| waking up and completing morning routine (drying off) | 07:30–07:35 |
+| waking up and completing morning routine (getting dressed) | 07:35–07:40 |
+| waking up and completing morning routine (combing hair) | 07:40–07:45 |
+| waking up and completing morning routine (applying skincare) | 07:45–07:50 |
+| waking up and completing morning routine (preparing for the day) | 07:50–07:55 |
+| waking up and completing morning routine (walking to Hobbs cafe) | 07:55–08:00 |
+| walking to Hobbs cafe (reviewing notes for the day) | 08:00–08:10 |
+| walking to Hobbs cafe (packing up necessary items) | 08:10–08:15 |
+| walking to Hobbs cafe (locking up the house) | 08:15–08:20 |
+| walking to Hobbs cafe (checking the weather) | 08:20–08:25 |
+| walking to Hobbs cafe (choosing the attire) | 08:25–08:30 |
+| walking to Hobbs cafe (getting dressed) | 08:30–08:35 |
+| walking to Hobbs cafe (making a quick breakfast) | 08:35–08:40 |
+| walking to Hobbs cafe (packing the briefcase) | 08:40–08:45 |
+| walking to Hobbs cafe (grabbing the keys) | 08:45–08:50 |
+| walking to Hobbs cafe (walking to the cafe) | 08:50–08:55 |
+| walking to Hobbs cafe (arriving at Hobbs cafe) | 08:55–09:00 |
+| opening Hobbs Cafe (reviewing notes from the previous day) | 09:00–09:05 |
+| opening Hobbs Cafe (preparing for the day) | 09:05–09:15 |
+| opening Hobbs Cafe (checking inventory and supplies) | 09:15–09:25 |
+| opening Hobbs Cafe (training new baristas) | 09:25–09:30 |
+| opening Hobbs Cafe (checking equipment) | 09:30–09:35 |
+| opening Hobbs Cafe (setting up cafe tables and chairs) | 09:35–09:40 |
+| opening Hobbs Cafe (preparing beverage ingredients) | 09:40–09:45 |
+| opening Hobbs Cafe (preparing food ingredients) | 09:45–09:50 |
+| opening Hobbs Cafe (opening the cafe doors and windows) | 09:50–10:00 |
+| managing cafe operations and monitoring baristas | 10:00–12:00 |
+| having lunch | 12:00–13:00 |
+| managing cafe operations and monitoring baristas | 13:00–16:00 |
+| closing Hobbs Cafe | 16:00–17:00 |
+| walking back home | 17:00–18:00 |
+| eating dinner | 18:00–19:00 |
+| sleeping | 19:00–24:00 |
 
 ### 4.4 Downstream effects
 
 **Do agents with better plans behave differently? More social interactions? Different valence patterns?**
 
-Your answer:
+![Bernard vs Bernard + new rules](../ex4_valence.png)
+
+The agents had fewer memories with the new generated plan. Bernard's valence trajectory was less volatile under the new plan since it stayed at 0.0 valence for most of the run's time interval. The new plan for Bernard also had fewer sub-task sand instead longer duration activities beyond 10:00 time.
 
 ---
 
@@ -277,8 +399,10 @@ Your answer:
 
 **What was the most surprising finding across all exercises?**
 
-Your answer:
+The most surprising finding was how much more effective model B was at interpreting Bernard's personality than model A. While Model A forced Bernard to stay friendly in tone, Model B, on the other hand, showed no signs of friendlynes.
 
 **If you were designing an agent simulation for a real application, what would you do differently based on what you learned?**
 
-Your answer:
+For a real application, I would avoid using small and older generation LLMs to simulate agent interactions since Qwen 2.5 limited the quality of the agent thoughts and interactions when compared to Qwen 3.8, which compromised the realism of the simulation.
+
+

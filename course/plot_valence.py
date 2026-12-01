@@ -1,5 +1,3 @@
-"""Plot recorded memory valence against simulation time."""
-
 import argparse
 import json
 from collections import defaultdict
@@ -33,20 +31,15 @@ def read_scores(paths, persona, messages, start, end, simulation_date=None):
                     if start <= hour_minute <= end:
                         scores[timestamp].append(record["valence"])
     selected_day = simulation_date or first_day
-    return {timestamp: values for timestamp, values in scores.items()
-            if timestamp.date() == selected_day}, selected_day
+    return {timestamp: values for timestamp, values in scores.items() if timestamp.date() == selected_day}, selected_day
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
-        "--series", action="append", nargs="+", required=True,
-        metavar="VALUE", help="Label, persona name, then one or more run.jsonl paths",
-    )
+    parser.add_argument("--series", action="append", nargs="+", required=True, metavar="VALUE", help="Label, persona name, then one or more run.jsonl paths")
     parser.add_argument("--start", default="00:00", help="First simulated minute (HH:MM)")
     parser.add_argument("--end", default="23:59", help="Last simulated minute (HH:MM)")
-    parser.add_argument("--date", type=date.fromisoformat,
-                        help="Simulation date (YYYY-MM-DD). Defaults to the first logged day.")
+    parser.add_argument("--date", type=date.fromisoformat, help="Simulation date (YYYY-MM-DD). Defaults to the first logged day.")
     parser.add_argument("--kind", choices=["event", "thought", "chat", "all"], default="all")
     parser.add_argument("--output", type=Path, default=Path("valence.png"))
     args = parser.parse_args()

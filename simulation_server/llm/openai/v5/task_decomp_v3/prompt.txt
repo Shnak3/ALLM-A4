@@ -51,11 +51,16 @@ Break down the current activity for **{{ .Persona.Name }}** into sub-tasks.
     - Prefer expressing activities at a fine-grained resolution, typically around 5 minutes per sub-task.
     - Use longer durations only when the activity is continuous and cannot be meaningfully subdivided.
     - Do not merge distinct actions into a single sub-task.
+    - Put prerequisites before the actions that depend on them.
 6.  **Task Language:** The `task` field must be a gerund verb phrase only.
     - Use present continuous form (e.g., "unlocking the door", "turning on the lights").
     - Do NOT include the persona name.
     - Do NOT include the word "is".
     - Do NOT include a subject or full sentence.
+7.  **Transitions:** If the activity involves going somewhere, include actual travel to the named destination.
+    - Keep any departure preparation brief and place destination-specific actions after arrival.
+8.  **Breaks:** Sometimes include one five minute break at a natural stopping point if an activity can fit it.
+    - Account for it within the original time budget.
 
 ### OUTPUT FORMAT
 Return exactly one JSON object.
