@@ -509,7 +509,7 @@ func (p *Persona) iterativeGenerateConversation(target *Persona, maze *maze.Maze
 		length += len(utt.Speaker) + len(utt.Sentence) + 3
 	}
 
-	return chat, int(float64(length)/8) / 30
+	return chat, max(1, int(float64(length)/8)/30)
 }
 
 func (p *Persona) chatReact(maze *maze.Maze, reactionMode string, personas map[string]*Persona) {

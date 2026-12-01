@@ -94,6 +94,7 @@ celerybeat-schedule
 # virtualenv
 venv/
 ENV/
+.venv/
 
 # Spyder project settings
 .spyderproject
@@ -111,4 +112,19 @@ frontend_server/storage/base_cafe_spiral_*
 !frontend_server/storage/base_cafe_spiral_full
 simulation/*
 !simulation/base_cafe_spiral/
+!simulation/simulation_files.zip
 __debug_bin*
+/ex1_bernard_v1
+/ex1_bernard_v2
+/ex1_bernard_v3
+/ex2_bernard_v2_model_A
+/ex2_bernard_v2_model_B
+/ex3_bernard_v2_negbias
+/ex4_bernard_v2
+!logs/ex1_bernard_v1
+!logs/ex1_bernard_v2
+!logs/ex1_bernard_v3
+!logs_ex4/ex4_bernard_v2
+!logs_model_A/ex2_bernard_v2_model_A
+!logs_model_B/ex2_bernard_v2_model_B
+!logs_negbias/ex3_bernard_v2_negbias
